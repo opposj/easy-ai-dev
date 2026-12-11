@@ -7,7 +7,7 @@ if $TUI !=# '0'
 	call plug#end()
 endif
 
-set tabstop=4 shiftwidth=4 autoindent hls is wildoptions=pum ignorecase smartcase termguicolors
+set tabstop=4 shiftwidth=4 autoindent hls is wildmenu wildoptions=pum ignorecase smartcase termguicolors
 
 silent! nnoremap <silent> <unique> <leader>yw :<c-u>call system('base64 -w 0 <bar> xargs -I {} printf "\033]52;c;%s\a" {} > /dev/tty', "<c-r><c-w>")<cr>
 silent! nnoremap <silent> <unique> <leader>y<s-w> :<c-u>call system('base64 -w 0 <bar> xargs -I {} printf "\033]52;c;%s\a" {} > /dev/tty', "<c-r><c-a>")<cr>
